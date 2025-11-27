@@ -1,0 +1,382 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "FreeU",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "FreeU"
+      },
+      "url": "/"
+    },
+    "nav": {
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": [
+        {
+          "title": "账单",
+          "url": "/settings/billing",
+          "icon": "CreditCard"
+        },
+        {
+          "title": "活动",
+          "url": "/activity",
+          "icon": "Activity"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "id": "hero",
+    "title": "您的 AI 文件整理助手",
+    "highlight_text": "全自动",
+    "description": "像专业人士一样整理文件。自动分析、智能规划、精准执行——无需对话，完全自动化。",
+    "buttons": [
+      {
+        "title": "下载 macOS 版本",
+        "icon": "Download",
+        "url": "/download",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "avatars_tip": "数千用户正在整理文件",
+    "show_award": false
+  },
+  "logos": {
+    "title": "FreeU 建立在巨人的肩膀上",
+    "items": [
+      {
+        "title": "Next.js",
+        "image": {
+          "src": "/imgs/logos/nextjs.svg",
+          "alt": "Next.js"
+        }
+      },
+      {
+        "title": "React",
+        "image": {
+          "src": "/imgs/logos/react.svg",
+          "alt": "React"
+        }
+      },
+      {
+        "title": "TailwindCSS",
+        "image": {
+          "src": "/imgs/logos/tailwindcss.svg",
+          "alt": "TailwindCSS"
+        }
+      },
+      {
+        "title": "Shadcn/UI",
+        "image": {
+          "src": "/imgs/logos/shadcn.svg",
+          "alt": "Shadcn/UI"
+        }
+      },
+      {
+        "title": "Vercel",
+        "image": {
+          "src": "/imgs/logos/vercel.svg",
+          "alt": "Vercel"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "id": "introduce",
+    "title": "核心技术特性",
+    "label": "功能",
+    "description": "基于前沿 AI 技术构建，像专业整理师一样工作。",
+    "image": {
+      "src": "/imgs/features/landing-page.png",
+      "alt": "features"
+    },
+    "items": [
+      {
+        "title": "智能体 AI",
+        "description": "自动规划整理。智能体系统自主感知文件状态，无需人工干预即可制定最优策略。",
+        "icon": "RiRobot2Line",
+        "image": {
+          "src": "/imgs/features/1.png",
+          "alt": "Agentic AI"
+        }
+      },
+      {
+        "title": "上下文工程",
+        "description": "理解您的助手。精心设计的上下文工程，深入理解您的文件习惯和偏好。",
+        "icon": "RiBrainLine",
+        "image": {
+          "src": "/imgs/features/2.png",
+          "alt": "Context Engineering"
+        }
+      },
+      {
+        "title": "计算机使用",
+        "description": "为您操作计算机。AI 智能体直接控制系统文件，自动完成移动、重命名、归档等操作。",
+        "icon": "RiComputerLine",
+        "image": {
+          "src": "/imgs/features/3.png",
+          "alt": "Computer Use"
+        }
+      },
+      {
+        "title": "完全自动化",
+        "description": "无需对话。像专业整理师一样工作：分析、规划、执行，全程无需人工干预。",
+        "icon": "RiMagicLine",
+        "image": {
+          "src": "/imgs/features/4.png",
+          "alt": "Fully Automated"
+        }
+      }
+    ]
+  },
+  "benefits": {
+    "id": "benefits",
+    "title": "未来展望",
+    "label": "路线图",
+    "description": "从文件整理到知识管理。",
+    "items": [
+      {
+        "title": "OCR + VLA 模型",
+        "description": "理解截图和上下文，自动提取关键信息，让每张图片都成为可搜索的知识。（即将推出）",
+        "icon": "RiEye2Line",
+        "image": {
+          "src": "/imgs/features/user-billing.png",
+          "alt": "OCR"
+        }
+      },
+      {
+        "title": "个人知识库",
+        "description": "自动将文件内容总结到知识库中。AI 主动为您服务，随时检索相关信息。（计划中）",
+        "icon": "RiBook2Line",
+        "image": {
+          "src": "/imgs/features/admin-settings.png",
+          "alt": "Knowledge Base"
+        }
+      },
+      {
+        "title": "移动版本",
+        "description": "整理相册中的截图和照片，自动分类到知识库。（计划中）",
+        "icon": "RiSmartphoneLine",
+        "image": {
+          "src": "/imgs/features/landing-page.png",
+          "alt": "Mobile"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "id": "usage",
+    "title": "工作流程",
+    "description": "像家庭整理师一样工作：感知 → 规划 → 执行。三步实现专业整理。",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "workflow"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "1. 感知 - 带到工作区",
+        "description": "只需指定要整理的文件夹，AI 整理师立即开始感知环境。",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "Perceive"
+        }
+      },
+      {
+        "title": "2. 规划 - 可视化工作流",
+        "description": "AI 自动分析文件并流式传输整理计划。您可以实时查看过程并随时调整。",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "Plan"
+        }
+      },
+      {
+        "title": "3. 执行 - 整理报告",
+        "description": "确认后自动执行，完成后生成详细报告。每个文件的目的地都很清楚。",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "Execute"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "为什么选择 FreeU？",
+    "description": "隐私优先、本地处理、闪电般快速。",
+    "items": [
+      {
+        "title": "隐私优先",
+        "description": "所有文件操作都在本地完成，保护您的隐私。",
+        "icon": "RiShieldCheckFill"
+      },
+      {
+        "title": "闪电般快速",
+        "description": "几秒钟内整理数百个文件。数小时的手工工作在几秒钟内完成。",
+        "icon": "RiFlashlightFill"
+      },
+      {
+        "title": "完全透明",
+        "description": "所有操作都清晰可见。每个操作的详细预览。",
+        "icon": "RiEyeFill"
+      },
+      {
+        "title": "开源",
+        "description": "透明且值得信赖。",
+        "icon": "RiGithubFill"
+      },
+      {
+        "title": "macOS 11+",
+        "description": "原生支持现代 macOS。",
+        "icon": "RiAppleFill"
+      },
+      {
+        "title": "永久免费",
+        "description": "无需信用卡。",
+        "icon": "RiMoneyDollarCircleFill"
+      }
+    ]
+  },
+  "stats": {
+    "id": "stats",
+    "title": "性能表现",
+    "description": "在 30 秒内整理 100+ 个文件。",
+    "items": [
+      {
+        "title": "100+",
+        "description": "文件 / 30秒"
+      },
+      {
+        "title": "47",
+        "description": "已处理文件"
+      },
+      {
+        "title": "3",
+        "description": "已创建文件夹"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "用户评价",
+    "description": "加入数千名用户，节省文件整理时间。",
+    "items": [
+      {
+        "name": "Alex",
+        "role": "设计师",
+        "quote": "FreeU 把我从混乱的桌面中拯救出来。太神奇了！",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "alex"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "常见问题",
+    "description": "关于 FreeU 的常见问题。",
+    "tip": "如需更多帮助，请联系 <a href='mailto:support@free.cloud' class='text-primary font-medium hover:underline'>support@free.cloud</a>。",
+    "items": [
+      {
+        "question": "真的免费吗？",
+        "answer": "是的，FreeU 完全免费且开源。"
+      },
+      {
+        "question": "会上传我的文件吗？",
+        "answer": "不会，所有处理都在您的设备本地完成。"
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "准备好整理您的数字生活了吗？",
+    "description": "加入数千名使用 AI 智能体系统节省文件整理时间的用户。",
+    "buttons": [
+      {
+        "title": "下载 macOS 版本",
+        "url": "/download",
+        "target": "_self",
+        "icon": "Download"
+      },
+      {
+        "title": "在 GitHub 上查看",
+        "url": "https://github.com/freeu",
+        "target": "_blank",
+        "variant": "outline",
+        "icon": "Github"
+      }
+    ]
+  },
+  "subscribe": {
+    "id": "subscribe",
+    "title": "订阅更新",
+    "description": "获取 FreeU 的最新消息。",
+    "submit": {
+      "input": {
+        "placeholder": "输入您的邮箱"
+      },
+      "button": {
+        "title": "订阅"
+      },
+      "action": "/api/subscribe"
+    }
+  },
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "FreeU",
+      "description": "Free U, for U • 由智能体 AI 驱动",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "FreeU"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "Github",
+          "icon": "Github",
+          "url": "https://github.com/freeu",
+          "target": "_blank"
+        },
+        {
+          "title": "邮箱",
+          "icon": "Mail",
+          "url": "mailto:support@free.cloud",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "隐私政策",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "服务条款",
+          "url": "/terms-of-service"
+        }
+      ]
+    },
+    "show_theme": true,
+    "show_locale": false
+  }
+}

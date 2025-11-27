@@ -1,0 +1,385 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "FreeU",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "FreeU"
+      },
+      "url": "/"
+    },
+    "nav": {
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": [
+        {
+          "title": "Billing",
+          "url": "/settings/billing",
+          "icon": "CreditCard"
+        },
+        {
+          "title": "Activity",
+          "url": "/activity",
+          "icon": "Activity"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Your AI File Organizer",
+    "highlight_text": "Fully Automated",
+    "description": "Organize your files like a pro. Auto-analyze, smart plan, precise execution — no talking needed, fully automated.",
+  
+
+    "buttons": [
+      {
+        "title": "Download macOS Version",
+        "icon": "Download",
+        "url": "/download",
+        "target": "_self",
+        "variant": "default"
+      }
+   
+    ],
+    "show_avatars": false,
+    "avatars_tip": "Thousands of users are organizing files",
+    "show_award": false
+  },
+  "logos": {
+    "title": "FreeU is built on the shoulders of giants",
+    "items": [
+      {
+        "title": "Next.js",
+        "image": {
+          "src": "/imgs/logos/nextjs.svg",
+          "alt": "Next.js"
+        }
+      },
+      {
+        "title": "React",
+        "image": {
+          "src": "/imgs/logos/react.svg",
+          "alt": "React"
+        }
+      },
+      {
+        "title": "TailwindCSS",
+        "image": {
+          "src": "/imgs/logos/tailwindcss.svg",
+          "alt": "TailwindCSS"
+        }
+      },
+      {
+        "title": "Shadcn/UI",
+        "image": {
+          "src": "/imgs/logos/shadcn.svg",
+          "alt": "Shadcn/UI"
+        }
+      },
+      {
+        "title": "Vercel",
+        "image": {
+          "src": "/imgs/logos/vercel.svg",
+          "alt": "Vercel"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "id": "introduce",
+    "title": "Core Technical Features",
+    "label": "Features",
+    "description": "Built on frontier AI technology, working like a professional organizer.",
+    "image": {
+      "src": "/imgs/features/landing-page.png",
+      "alt": "features"
+    },
+    "items": [
+      {
+        "title": "Agentic AI",
+        "description": "Auto-plan organization. The agent system autonomously perceives file status and formulates optimal strategies without human intervention.",
+        "icon": "RiRobot2Line",
+        "image": {
+          "src": "/imgs/features/1.png",
+          "alt": "Agentic AI"
+        }
+      },
+      {
+        "title": "Context Engineering",
+        "description": "An assistant that understands you. Carefully designed context engineering to deeply understand your file habits and preferences.",
+        "icon": "RiBrainLine",
+        "image": {
+          "src": "/imgs/features/2.png",
+          "alt": "Context Engineering"
+        }
+      },
+      {
+        "title": "Computer Use",
+        "description": "Operates your computer for you. AI agent directly controls the file system to auto-complete moving, renaming, archiving, etc.",
+        "icon": "RiComputerLine",
+        "image": {
+          "src": "/imgs/features/3.png",
+          "alt": "Computer Use"
+        }
+      },
+      {
+        "title": "Fully Automated",
+        "description": "No talking needed. Works like a pro organizer: analyze, plan, execute, all without human intervention.",
+        "icon": "RiMagicLine",
+        "image": {
+          "src": "/imgs/features/4.png",
+          "alt": "Fully Automated"
+        }
+      }
+    ]
+  },
+  "benefits": {
+    "id": "benefits",
+    "title": "Future Outlook",
+    "label": "Roadmap",
+    "description": "From file organization to knowledge management.",
+    "items": [
+      {
+        "title": "OCR + VLA Models",
+        "description": "Understand screenshots and context, auto-extract key info, making every image searchable knowledge. (Coming Soon)",
+        "icon": "RiEye2Line",
+        "image": {
+          "src": "/imgs/features/user-billing.png",
+          "alt": "OCR"
+        }
+      },
+      {
+        "title": "Personal Knowledge Base",
+        "description": "Auto-summarize file content into a knowledge base. AI actively serves you, retrieving relevant info anytime. (Planned)",
+        "icon": "RiBook2Line",
+        "image": {
+          "src": "/imgs/features/admin-settings.png",
+          "alt": "Knowledge Base"
+        }
+      },
+      {
+        "title": "Mobile Version",
+        "description": "Organize screenshots and photos in your album, auto-categorize into knowledge base. (Planned)",
+        "icon": "RiSmartphoneLine",
+        "image": {
+          "src": "/imgs/features/landing-page.png",
+          "alt": "Mobile"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "id": "usage",
+    "title": "Workflow",
+    "description": "Works like a home organizer: Perceive → Plan → Execute. Three steps to professional organization.",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "workflow"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "1. Perceive - Bring to Workspace",
+        "description": "Just specify the folder to organize, and the AI organizer immediately starts perceiving the environment.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "Perceive"
+        }
+      },
+      {
+        "title": "2. Plan - Visual Workflow",
+        "description": "AI auto-analyzes files and streams the organization plan. You can see the process in real-time and adjust anytime.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "Plan"
+        }
+      },
+      {
+        "title": "3. Execute - Organization Report",
+        "description": "Auto-executes after confirmation, generating a detailed report upon completion. Every file's destination is clear.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "Execute"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "Why FreeU?",
+    "description": "Privacy-first, local processing, lightning fast.",
+    "items": [
+      {
+        "title": "Privacy First",
+        "description": "All file operations are completed locally to protect your privacy.",
+        "icon": "RiShieldCheckFill"
+      },
+      {
+        "title": "Lightning Fast",
+        "description": "Organize hundreds of files in seconds. Hours of manual work done in seconds.",
+        "icon": "RiFlashlightFill"
+      },
+      {
+        "title": "Totally Transparent",
+        "description": "All operations are clearly visible. Detailed preview of every action.",
+        "icon": "RiEyeFill"
+      },
+      {
+        "title": "Open Source",
+        "description": "Transparent and trustworthy.",
+        "icon": "RiGithubFill"
+      },
+      {
+        "title": "macOS 11+",
+        "description": "Native support for modern macOS.",
+        "icon": "RiAppleFill"
+      },
+      {
+        "title": "Forever Free",
+        "description": "No credit card required.",
+        "icon": "RiMoneyDollarCircleFill"
+      }
+    ]
+  },
+  "stats": {
+    "id": "stats",
+    "title": "Performance",
+    "description": "Organize 100+ files in less than 30 seconds.",
+    "items": [
+      {
+        "title": "100+",
+        "description": "Files / 30s"
+      },
+      {
+        "title": "47",
+        "description": "Files Processed"
+      },
+      {
+        "title": "3",
+        "description": "Folders Created"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "What Users Say",
+    "description": "Join thousands of users saving hours on file organization.",
+    "items": [
+      {
+        "name": "Alex",
+        "role": "Designer",
+        "quote": "FreeU saved me from my messy desktop. It's like magic!",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "alex"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "description": "Common questions about FreeU.",
+    "tip": "Contact <a href='mailto:support@free.cloud' class='text-primary font-medium hover:underline'>support@free.cloud</a> for more help.",
+    "items": [
+      {
+        "question": "Is it really free?",
+        "answer": "Yes, FreeU is completely free and open source."
+      },
+      {
+        "question": "Does it upload my files?",
+        "answer": "No, all processing happens locally on your device."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "Ready to organize your digital life?",
+    "description": "Join thousands of users using AI agent systems to save hours of file organization time.",
+    "buttons": [
+      {
+        "title": "Download macOS Version",
+        "url": "/download",
+        "target": "_self",
+        "icon": "Download"
+      },
+      {
+        "title": "View on GitHub",
+        "url": "https://github.com/freeu",
+        "target": "_blank",
+        "variant": "outline",
+        "icon": "Github"
+      }
+    ]
+  },
+  "subscribe": {
+    "id": "subscribe",
+    "title": "Subscribe to updates",
+    "description": "Get the latest news from FreeU.",
+    "submit": {
+      "input": {
+        "placeholder": "Enter your email"
+      },
+      "button": {
+        "title": "Subscribe"
+      },
+      "action": "/api/subscribe"
+    }
+  },
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "FreeU",
+      "description": "Free U, for U • Powered by Agentic AI",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "FreeU"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "Github",
+          "icon": "Github",
+          "url": "https://github.com/freeu",
+          "target": "_blank"
+        },
+        {
+          "title": "Email",
+          "icon": "Mail",
+          "url": "mailto:support@free.cloud",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Terms of Service",
+          "url": "/terms-of-service"
+        }
+      ]
+    },
+    "show_theme": true,
+    "show_locale": false
+  }
+}
